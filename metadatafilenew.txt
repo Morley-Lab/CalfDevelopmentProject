@@ -1,0 +1,93 @@
+SampleID	sample_type	cohort 1	cohort	age	hutch	weaning	Ruminant	A	B	C	D	E	F	G	H	I	J	K	L	M	N	O	location	collection_date
+DNAPool16S_01	DNA_pool	Y						Y																
+DNAPool16S_02	DNA_pool	Y							Y															
+DNAPool16S_03	DNA_pool	Y								Y														
+DNAPool16S_04	DNA_pool	Y									Y													
+DNAPool16S_05	DNA_pool	Y										Y												
+DNAPool16S_06	DNA_pool	Y											Y											
+DNAPool16S_07	DNA_pool	Y												Y										
+DNAPool16S_08	DNA_pool	Y													Y									
+DNAPool16S_09	DNA_pool	Y														Y								
+DNAPool16S_10	DNA_pool	Y															Y							
+DNAPool16S_11	DNA_pool	Y																Y						
+DNAPool16S_12	DNA_pool	Y																	Y					
+DNAPool16S_13	DNA_pool	Y																		Y				
+DNAPool16S_14	DNA_pool	Y																			Y			
+DNAPool16S_15	DNA_pool	Y																				Y		
+FecalPool16S_01	Fecal_pool	Y						Y																
+FecalPool16S_02	Fecal_pool	Y							Y															
+FecalPool16S_03	Fecal_pool	Y								Y														
+FecalPool16S_04	Fecal_pool	Y									Y													
+FecalPool16S_05	Fecal_pool	Y										Y												
+FecalPool16S_06	Fecal_pool	Y											Y											
+FecalPool16S_07	Fecal_pool	Y												Y										
+FecalPool16S_08	Fecal_pool	Y													Y									
+FecalPool16S_09	Fecal_pool	Y														Y								
+FecalPool16S_10	Fecal_pool	Y															Y							
+FecalPool16S_11	Fecal_pool	Y																Y						
+FecalPool16S_12	Fecal_pool	Y																	Y					
+FecalPool16S_13	Fecal_pool	Y																		Y				
+FecalPool16S_14	Fecal_pool	Y																			Y			
+FecalPool16S_15	Fecal_pool	Y																				Y		
+Indiv16S_03	Calf		one	2	individual	Pre1	N	Y	n	n	n	n	n	n	n	n	Y	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_04	Calf		one	2	individual	Pre1	N	n	Y	n	n	n	n	n	n	n	Y	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_05	Calf		one	2	individual	Pre1	N	n	n	n	n	Y	n	n	Y	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_06	Calf		one	2	individual	Pre1	N	n	n	Y	n	n	n	n	Y	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_08	Calf		one	3	individual	Pre1	N	Y	n	n	n	n	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_09	Calf		one	3	individual	Pre1	N	n	Y	n	n	n	Y	n	n	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_10	Calf		one	3	individual	Pre1	N	Y	n	n	n	n	n	Y	n	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_11	Calf		two	39	individual	Pre2	N	n	n	Y	n	n	n	Y	n	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_12	Calf		two	39	individual	Pre2	N	n	n	n	Y	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_13	Calf		two	39	individual	Pre2	N	Y	n	n	n	n	Y	n	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_14	Calf		two	39	individual	Pre2	N	Y	n	n	n	n	n	n	n	Y	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_15	Calf		two	37	individual	Pre2	N	Y	n	n	n	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_16	Calf		two	37	individual	Pre2	N	n	n	Y	n	n	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_17	Calf		two	36	individual	Pre2	N	n	n	n	n	Y	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_18	Calf		two	36	individual	Pre2	N	n	n	Y	n	n	n	n	Y	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_19	Calf		two	36	individual	Pre2	N	n	n	Y	n	n	n	n	Y	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_20	Calf		two	39	individual	Pre2	N	n	n	n	n	Y	n	n	n	Y	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_21	Calf		three	90	individual	Pre3	N	n	n	n	n	Y	n	Y	n	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_22	Calf		three	90	individual	Pre3	N	n	n	n	Y	n	Y	n	n	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_23	Calf		three	90	individual	Pre3	N	n	n	Y	n	n	Y	n	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_24	Calf		three	90	individual	Pre3	N	Y	n	n	n	n	Y	n	n	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_25	Calf		three	90	individual	Pre3	N	n	Y	n	n	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_26	Calf		three	90	individual	Pre3	N	n	n	n	n	Y	n	n	Y	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_27	Calf		three	93	individual	Pre3	N	n	Y	n	n	n	n	n	n	n	Y	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_28	Calf		three	93	individual	Pre3	N	n	n	n	Y	n	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_29	Calf		three	93	individual	Pre3	N	n	n	n	Y	n	n	n	Y	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_30	Calf		three	72	individual	Pre3	N	n	n	n	Y	n	Y	n	n	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_39	Calf		four	87	group	Post1	Y	n	n	Y	n	n	n	n	n	n	Y	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_44	Calf		five	88	group	Post1	Y	Y	n	n	n	n	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_36	Calf		four	89	group	Post1	Y	n	n	n	n	Y	n	n	n	Y	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_31	Calf		four	90	group	Post1	Y	n	n	n	n	Y	n	n	n	Y	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_37	Calf		four	90	group	Post1	Y	n	n	n	n	Y	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_38	Calf		four	90	group	Post1	Y	n	n	n	Y	n	Y	n	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_40	Calf		four	90	group	Post1	Y	n	Y	n	n	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_34	Calf		four	92	group	Post1	Y	n	Y	n	n	n	n	n	Y	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_35	Calf		four	92	group	Post1	Y	Y	n	n	n	n	Y	n	n	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_32	Calf		four	93	group	Post1	Y	n	n	n	Y	n	Y	n	n	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_33	Calf		four	93	group	Post1	Y	n	Y	n	n	n	n	n	n	Y	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_50	Calf		five	93	group	Post1	Y	n	n	n	n	Y	n	n	Y	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_46	Calf		five	94	group	Post2	Y	n	n	n	Y	n	n	n	n	n	Y	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_43	Calf		five	95	group	Post2	Y	n	n	n	n	Y	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_48	Calf		five	95	group	Post2	Y	n	n	Y	n	n	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_41	Calf		five	97	group	Post2	Y	n	Y	n	n	n	n	n	n	Y	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_42	Calf		five	97	group	Post2	Y	n	n	n	Y	n	n	Y	n	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_47	Calf		five	97	group	Post2	Y	n	Y	n	n	n	n	Y	n	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_45	Calf		five	99	group	Post2	Y	Y	n	n	n	n	n	n	Y	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+Indiv16S_49	Calf		five	99	group	Post2	Y	n	n	Y	n	n	n	n	Y	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+CompA-NoCoh1	DNA_pool	N						Y																
+CompB-NoCoh1	DNA_pool	N							Y															
+CompC-NoCoh1	DNA_pool	N								Y														
+CompD-NoCoh1	DNA_pool	N									Y													
+CompE-NoCoh1	DNA_pool	N										Y												
+CompF-NoCoh1	DNA_pool	N											Y											
+CompG-NoCoh1	DNA_pool	N												Y										
+CompH-NoCoh1	DNA_pool	N													Y									
+CompI-NoCoh1	DNA_pool	N														Y								
+CompJ-NoCoh1	DNA_pool	N															Y							
+CompK-NoCoh1	DNA_pool	N																Y						
+CompL-NoCoh1	DNA_pool	N																	Y					
+CompM-NoCoh1	DNA_pool	N																		Y				
+CompN-NoCoh1	DNA_pool	N																			Y			
+CompO-NoCoh1	DNA_pool	N																				Y		

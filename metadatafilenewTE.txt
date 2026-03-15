@@ -1,0 +1,77 @@
+SampleID	sample_type	cohort 1	cohort	age	hutch	weaning	RawPaired 	Nonhost	AMRHits	RawPerc	NonHostPerc	SNPConfmMatrix	SNPRawPerc	SNPConfNonHostPerc	Ruminant	A	B	C	D	E	F	G	H	I	J	K	L	M	N	O	location	collection_date
+NAHMS2_DNAPoolTE_01	DNA_pool	Y														Y																
+NAHMS2_DNAPoolTE_02	DNA_pool	Y															Y															
+NAHMS2_DNAPoolTE_03	DNA_pool	Y																Y														
+NAHMS2_DNAPoolTE_04	DNA_pool	Y																	Y													
+NAHMS2_DNAPoolTE_05	DNA_pool	Y																		Y												
+NAHMS2_DNAPoolTE_06	DNA_pool	Y																			Y											
+NAHMS2_DNAPoolTE_07	DNA_pool	Y																				Y										
+NAHMS2_DNAPoolTE_08	DNA_pool	Y																					Y									
+NAHMS2_DNAPoolTE_09	DNA_pool	Y																						Y								
+NAHMS2_DNAPoolTE_10	DNA_pool	Y																							Y							
+NAHMS2_DNAPoolTE_11	DNA_pool	Y																								Y						
+NAHMS2_DNAPoolTE_12	DNA_pool	Y																									Y					
+NAHMS2_DNAPoolTE_13	DNA_pool	Y																										Y				
+NAHMS2_DNAPoolTE_14	DNA_pool	Y																											Y			
+NAHMS2_DNAPoolTE_15	DNA_pool	Y																												Y		
+NAHMS2_FecalPoolTE_01	Fecal_pool	Y														Y																
+NAHMS2_FecalPoolTE_02	Fecal_pool	Y															Y															
+NAHMS2_FecalPoolTE_03	Fecal_pool	Y																Y														
+NAHMS2_FecalPoolTE_04	Fecal_pool	Y																	Y													
+NAHMS2_FecalPoolTE_05	Fecal_pool	Y																		Y												
+NAHMS2_FecalPoolTE_06	Fecal_pool	Y																			Y											
+NAHMS2_FecalPoolTE_07	Fecal_pool	Y																				Y										
+NAHMS2_FecalPoolTE_08	Fecal_pool	Y																					Y									
+NAHMS2_FecalPoolTE_09	Fecal_pool	Y																						Y								
+NAHMS2_FecalPoolTE_10	Fecal_pool	Y																							Y							
+NAHMS2_FecalPoolTE_11	Fecal_pool	Y																								Y						
+NAHMS2_FecalPoolTE_12	Fecal_pool	Y																									Y					
+NAHMS2_FecalPoolTE_13	Fecal_pool	Y																										Y				
+NAHMS2_FecalPoolTE_14	Fecal_pool	Y																											Y			
+NAHMS2_FecalPoolTE_15	Fecal_pool	Y																												Y		
+NAHMS2_IndivTE_03	Calf		one	2	individual	Pre1	51949173	39324050	1190300	1%	2%	1244426			N	Y	n	n	n	n	n	n	n	n	Y	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_04	Calf		one	2	individual	Pre1	46756523	36940461	985525	1%	1%	1010737			N	n	Y	n	n	n	n	n	n	n	Y	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_05	Calf		one	2	individual	Pre1	63513115	50921253	565246	0%	1%	576104			N	n	n	n	n	Y	n	n	Y	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_06	Calf		one	2	individual	Pre1	55211316	42788418	1076227	1%	1%	1104910			N	n	n	Y	n	n	n	n	Y	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_08	Calf		one	3	individual	Pre1	79609736	61968485	1321298	1%	1%	1365315			N	Y	n	n	n	n	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_09	Calf		one	3	individual	Pre1	51229809	32244737	1084950	1%	2%	1112231			N	n	Y	n	n	n	Y	n	n	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_10	Calf		one	3	individual	Pre1	67165545	51284450	1269662	1%	1%	1301692			N	Y	n	n	n	n	n	Y	n	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_11	Calf		two	39	individual	Pre2	72857567	51943004	724190	0%	1%	752112			N	n	n	Y	n	n	n	Y	n	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_12	Calf		two	39	individual	Pre2	58327369	38457810	541315	0%	1%	562749			N	n	n	n	Y	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_13	Calf		two	39	individual	Pre2	56013202	43913005	965640	1%	1%	988607			N	Y	n	n	n	n	Y	n	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_14	Calf		two	39	individual	Pre2	69923892	52114397	578863	0%	1%	603806			N	Y	n	n	n	n	n	n	n	Y	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_15	Calf		two	37	individual	Pre2	67933972	49855316	899207	1%	1%	925526			N	Y	n	n	n	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_16	Calf		two	37	individual	Pre2	55789795	41136540	468540	0%	1%	492197			N	n	n	Y	n	n	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_17	Calf		two	36	individual	Pre2	59734980	44924317	752791	1%	1%	788905			N	n	n	n	n	Y	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_18	Calf		two	36	individual	Pre2	67043143	48896817	468276	0%	0%	492700			N	n	n	Y	n	n	n	n	Y	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_19	Calf		two	36	individual	Pre2	70142515	48821598	979249	1%	1%	998942			N	n	n	Y	n	n	n	n	Y	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_20	Calf		two	39	individual	Pre2	50003708	35031383	771113	1%	1%	789969			N	n	n	n	n	Y	n	n	n	Y	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_21	Calf		three	90	individual	Pre3	41439929	29087178	438277	1%	1%	451358			N	n	n	n	n	Y	n	Y	n	n	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_22	Calf		three	90	individual	Pre3	75790445	55522145	445349	0%	0%	462221			N	n	n	n	Y	n	Y	n	n	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_23	Calf		three	90	individual	Pre3	40744378	27292390	462798	1%	1%	477974			N	n	n	Y	n	n	Y	n	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_24	Calf		three	90	individual	Pre3	59241383	41044845	451591	0%	1%	472077			N	Y	n	n	n	n	Y	n	n	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_25	Calf		three	90	individual	Pre3	55030649	36705053	314043	0%	0%	323407			N	n	Y	n	n	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_26	Calf		three	90	individual	Pre3	65611099	47361577	463481	0%	0%	482896			N	n	n	n	n	Y	n	n	Y	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_27	Calf		three	93	individual	Pre3	76364301	58750608	627274	0%	1%	654513			N	n	Y	n	n	n	n	n	n	n	Y	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_28	Calf		three	93	individual	Pre3	101504071	74313647	892272	0%	1%	920483			N	n	n	n	Y	n	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_29	Calf		three	93	individual	Pre3	27125512	20888997	450807	1%	1%	467356			N	n	n	n	Y	n	n	n	Y	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_31	Calf		four	90	group	Post1	65854742	48001755	446481	0%	0%	462810			Y	n	n	n	n	Y	n	n	n	Y	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_32	Calf		four	93	group	Post1	60510987	45780803	426342	0%	0%	449766			Y	n	n	n	Y	n	Y	n	n	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_33	Calf		four	93	group	Post1	42575508	34965687	542515	1%	1%	564519			Y	n	Y	n	n	n	n	n	n	Y	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_34	Calf		four	92	group	Post1	77091097	56741646	652284	0%	1%	678207			Y	n	Y	n	n	n	n	n	Y	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_35	Calf		four	92	group	Post1	62493715	46745134	489071	0%	1%	508322			Y	Y	n	n	n	n	Y	n	n	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_36	Calf		four	89	group	Post1	52306905	29424483	323984	0%	1%	337324			Y	n	n	n	n	Y	n	n	n	Y	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_37	Calf		four	90	group	Post1	67642726	45385455	607253	0%	1%	626232			Y	n	n	n	n	Y	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_38	Calf		four	90	group	Post1	33870131	23796165	531606	1%	1%	547264			Y	n	n	n	Y	n	Y	n	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_39	Calf		four	87	group	Post1	42700483	28709694	696482	1%	1%	717307			Y	n	n	Y	n	n	n	n	n	n	Y	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_40	Calf		four	90	group	Post1	53333086	36481204	678080	1%	1%	699222			Y	n	Y	n	n	n	n	n	n	Y	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_41	Calf		five	97	group	Post2	42377443	29239906	346149	0%	1%	357708			Y	n	Y	n	n	n	n	n	n	Y	n	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_42	Calf		five	97	group	Post2	51057013	36646150	501679	0%	1%	516911			Y	n	n	n	Y	n	n	Y	n	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_43	Calf		five	95	group	Post2	39932455	28490715	410673	1%	1%	423915			Y	n	n	n	n	Y	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_44	Calf		five	88	group	Post1	62726072	45627938	596412	0%	1%	612308			Y	Y	n	n	n	n	n	n	n	n	Y	n	n	n	Y	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_45	Calf		five	99	group	Post2	97278775	71615547	733734	0%	1%	759304			Y	Y	n	n	n	n	n	n	Y	n	n	Y	n	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_46	Calf		five	94	group	Post2	75070081	54753595	535724	0%	0%	559836			Y	n	n	n	Y	n	n	n	n	n	Y	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_47	Calf		five	97	group	Post2	65050332	46797337	639975	0%	1%	665640			Y	n	Y	n	n	n	n	Y	n	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_48	Calf		five	95	group	Post2	68351181	51908441	558682	0%	1%	582135			Y	n	n	Y	n	n	n	Y	n	n	n	n	n	Y	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_49	Calf		five	99	group	Post2	52883214	38210746	770189	1%	1%	792418			Y	n	n	Y	n	n	n	n	Y	n	n	n	Y	n	n	n	"34.23¡ N, 102.41¡ W"	9/15/20
+NAHMS2_IndivTE_50	Calf		five	93	group	Post1	86173619	64978473	951467	1%	1%	980974			Y	n	n	n	n	Y	n	n	Y	n	n	n	n	n	n	Y	"34.23¡ N, 102.41¡ W"	9/15/20
